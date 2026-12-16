@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage kafka resources using SQL
+description: "Query, deploy and manage kafka share_group resources using SQL"
 custom_edit_url: null
 image: /img/stackql-kafka-provider-featured-image.png
 ---
