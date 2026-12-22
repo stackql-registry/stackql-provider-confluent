@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage confluent resources using SQL
+description: "Query, deploy and manage the connect_clusters resource in the confluent usm service using SQL"
 custom_edit_url: null
 image: /img/stackql-confluent-provider-featured-image.png
 ---

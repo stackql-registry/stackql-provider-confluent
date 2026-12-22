@@ -13,6 +13,7 @@ description: Query, deploy and manage Kafka dataplane resources (topics, ACLs, c
 custom_edit_url: null
 image: /img/stackql-kafka-provider-featured-image.png
 id: 'provider-intro'
+softwareApplication: true
 ---
 
 import CopyableCode from '@site/src/components/CopyableCode/CopyableCode';
